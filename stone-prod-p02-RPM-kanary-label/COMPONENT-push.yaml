@@ -39,14 +39,14 @@ spec:
     - name: self-ref-url
       value: "https://gitlab.cee.redhat.com/rhel-on-konflux/rpmbuild-pipeline"
     - name: self-ref-revision
-      value: bf3b4df8e611a0293e15228e36861e7338272287
+      value: bfc04540da7f192d3bc337a6cbd55925c4729fac
   pipelineRef:
     resolver: git
     params:
       - name: url
         value: https://gitlab.cee.redhat.com/rhel-on-konflux/rpmbuild-pipeline
       - name: revision
-        value: bf3b4df8e611a0293e15228e36861e7338272287
+        value: bfc04540da7f192d3bc337a6cbd55925c4729fac
       - name: pathInRepo
         value: pipeline/build-rpm-package.yaml
   taskRunTemplate:
