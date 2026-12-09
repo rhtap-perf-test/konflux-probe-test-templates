@@ -36,14 +36,14 @@ spec:
     - name: self-ref-url
       value: "https://github.com/konflux-ci/rpmbuild-pipeline.git"
     - name: self-ref-revision
-      value: f2d43a352cedad8eba411e5c2f717ccc604a56c3
+      value: 3483baf182e5bbe0f8572e8f255f9f7431705a88
   pipelineRef:
     resolver: git
     params:
       - name: url
         value: https://github.com/konflux-ci/rpmbuild-pipeline.git
       - name: revision
-        value: f2d43a352cedad8eba411e5c2f717ccc604a56c3
+        value: 3483baf182e5bbe0f8572e8f255f9f7431705a88
       - name: pathInRepo
         value: pipeline/build-rpm-package.yaml
   taskRunTemplate:
