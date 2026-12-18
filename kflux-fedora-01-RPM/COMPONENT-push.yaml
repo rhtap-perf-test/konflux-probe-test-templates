@@ -44,6 +44,8 @@ spec:
       value: "https://gitlab.com/fedora/infrastructure/konflux/rpmbuild-pipeline"
     - name: self-ref-revision
       value: c8a0bf7f6605239e7e2b3d8832c2627421ce0703
+    - name: script-environment-image
+      value: quay.io/redhat-user-workloads/rpm-build-pipeline-tenant/environment:latest@sha256:cdf46830f511c00efeea722a49552f56144cf5b50a1210c63e271c2f25eaf347
   pipelineRef:
     resolver: git
     params:
