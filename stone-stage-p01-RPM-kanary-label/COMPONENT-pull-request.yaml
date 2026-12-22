@@ -20,10 +20,16 @@ metadata:
   namespace: NAMESPACE
 spec:
   params:
+    - name: build-architectures
+      value:
+        - x86_64
+        - aarch64
     - name: build-platforms
       value:
         - linux/amd64
         - linux/arm64
+        - linux/s390x
+        - linux/ppc64le
     - name: package-name
       value: libecpg
     - name: git-url
