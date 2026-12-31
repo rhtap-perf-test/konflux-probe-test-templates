@@ -277,7 +277,7 @@ spec:
           emptyDir: {}
         steps:
         - name: use-trusted-artifact
-          image: quay.io/konflux-ci/build-trusted-artifacts:latest@sha256:6df16e808f147926a2ba5f88588350bd8f77e73fde43614e79ddbd6e2b097d2e
+          image: quay.io/konflux-ci/build-trusted-artifacts:latest@sha256:c955e79898e0c6dbaeefd182b2353ce5285f9f6fb2ddbef5aa62542be36a334f
           volumeMounts:
           - name: workdir
             mountPath: /var/workdir
